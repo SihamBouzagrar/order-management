@@ -1,37 +1,65 @@
-HELP.md
+# =========================
+# SPRING BOOT / MAVEN
+# =========================
 target/
-.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-### STS ###
-.apt_generated
+.mvn/wrapper/maven-wrapper.jar
+
+# IMPORTANT: KEEP MAVEN WRAPPER
+# mvnw
+# mvnw.cmd  (DO NOT IGNORE)
+
+# =========================
+# LOGS
+# =========================
+*.log
+logs/
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE - IntelliJ / STS / Eclipse
+# =========================
+.idea/
+*.iml
+*.iws
+*.ipr
 .classpath
-.factorypath
 .project
-.settings
+.settings/
 .springBeans
 .sts4-cache
+.apt_generated
+.factorypath
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
+# =========================
+# NETBEANS
+# =========================
 /nbproject/private/
 /nbbuild/
 /dist/
 /nbdist/
 /.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
 
-### VS Code ###
+# =========================
+# VS CODE
+# =========================
 .vscode/
-# === Maven ===
-.mvn/
-mvnw
-mvnw.cmd
+
+# =========================
+# DEVOPS / LOCAL FILES
+# =========================
+springboot.pid
+deploy.log
+
+# =========================
+# ENV FILES (SECURITY)
+# =========================
+.env
+application-local.properties
